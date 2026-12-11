@@ -48,6 +48,7 @@
 - [dmr-dishka](https://github.com/arturboyun/dmr-dishka) - Integration package for [Dishka](https://github.com/reagento/dishka/) with typing and async support.
 - [jam](https://jam.makridenko.com) - Authentication and authorization framework with [Django Modern REST integration](https://jam.makridenko.com/latest/integrations/django/dmr).
 - [dmr-controller-group](https://github.com/Rub1kCube/dmr-controller-group) - Groups Django Modern REST controllers under shared URL prefixes.
+- [django-smart-ratelimit](https://github.com/YasserShkeir/django-smart-ratelimit) - Rate limiting library with [throttles for Django Modern REST](https://django-smart-ratelimit.readthedocs.io/en/latest/dmr/): sliding window and token bucket algorithms, database, MongoDB and Memcached storage, and failover between backends.
 
 ## Tooling and Utilities
 
